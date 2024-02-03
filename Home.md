@@ -2,9 +2,9 @@ Anka Wikiye hoşgeldiniz!
 
 ## Klavye Kısayolları
 
-```mod``` is the ⌘ key on Mac, or the Ctrl key on Linux and Windows.
+```mod```  ⌘ Mac için tuş , veya Ctrl tuş Windows, Pardus ve diğer Linux dağıtımları için.
 
-Many of these shortcuts can be modified from the Min preferences.
+Bir çok kısayol Anka'nın tercihler sayfasından alındı
 
 olay | kısta yol | Alternative/Notes
 ---|---|---
