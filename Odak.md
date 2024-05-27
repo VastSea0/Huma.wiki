@@ -6,7 +6,7 @@ Hüma, sıradan bir tarayıcıdan çok daha fazlasıdır. Firefox tabanlı, özg
 Hüma'nın sunduğu bazı önemli özellikler şunlardır:
 
 * Özgür ve Açık Kaynak: Hüma'nın kaynak kodları herkese açıktır, bu sayede geliştiriciler kodları inceleyebilir, katkıda bulunabilir ve tarayıcıyı geliştirmeye yardımcı olabilirler.
-* Yerli Teknoloji: Hüma, Türk mühendisleri tarafından geliştirilmiş ve Türkiye'de üretilmiştir. Bu sayede ülkemizin teknoloji alanındaki bağımsızlığını ve güvenliğini artırmaya katkıda bulunur.
+* Yerli Teknoloji: Hüma, Egehan KAHRAMAN tarafından Pardus ekosistemi için geliştirilmiştir. Bu sayede ülkemizin teknoloji alanındaki bağımsızlığını ve güvenliğini artırmaya katkıda bulunur.
 * Artan Gizlilik ve Güvenlik: Hüma, kullanıcılarının gizliliğini korumayı ve verilerini güvende tutmayı en önemli önceliklerinden biri olarak görür. Bu amaçla tarayıcıda gelişmiş güvenlik özellikleri ve gizlilik ayarları yer almaktadır.
 * Geliştirilebilirlik: Hüma, eklentiler ve uzantılar ile genişletilebilir bir platformdur. Bu sayede kullanıcılar tarayıcının işlevlerini ihtiyaçlarına göre özelleştirebilirler.
 
